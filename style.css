@@ -1,0 +1,23 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+canvas {
+  display: block;
+}
+
+#hint {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 18px;
+  background: rgba(0,0,0,0.55);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-family: system-ui,Segoe UI,Roboto,Arial;
+  font-size: 13px;
+  z-index: 20;
+  pointer-events: none; /* allow clicks to pass through to the canvas */
+}
